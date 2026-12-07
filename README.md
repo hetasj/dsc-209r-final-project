@@ -2,11 +2,15 @@
 
 DSC 209R Final Project by Heta Joshi and Jade Romero
 
+**Live site:** https://hetasj.github.io/dsc-209r-final-project/
+
+**Demo video:** https://www.youtube.com/watch?v=dj9tvBV3Kcs
+
 An interactive D3.js visualization of how access to abortion care differed across U.S. states before the 2022 Dobbs decision, using the Guttmacher Institute's state-level data.
 
 ## Files
 
-- `index.html`: page structure, research question, and writeup
+- `index.html`: page structure, research question, guided story walkthrough, and takeaway
 - `style.css`: layout and styling
 - `main.js`: D3 map, ranked bar chart, and interactions
 - `abortion_access_by_state.csv`: cleaned data, one row per state, exported from `GuttmacherInstituteAbortionDataByState.xlsx`
@@ -39,7 +43,7 @@ We did not change, round, or fill in any values. All 51 rows have values for eve
 
 Note that the measures come from different years (2017 and 2020), and all of them predate the 2022 Dobbs decision. Each measure in the visualization is labeled with its year.
 
-## Features so far
+## Features
 
 - A six-step guided story (Back and Next buttons) that walks through the main findings: raw counts, clinic deserts, clinics vs. out-of-state travel, which states took in or sent out patients, and clinics vs. abortion rates
 - A scatter plot used in the story steps, showing each state and the correlation across all 51
